@@ -1,0 +1,400 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|solutionrelative:sk.onlinecourse.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.api\\controllers\\coursecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|solutionrelative:sk.onlinecourse.api\\controllers\\coursecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|solutionrelative:sk.onlinecourse.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|solutionrelative:sk.onlinecourse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|solutionrelative:sk.onlinecourse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.core\\models\\coursecategorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|solutionrelative:sk.onlinecourse.core\\models\\coursecategorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.service\\services\\courseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|solutionrelative:sk.onlinecourse.service\\services\\courseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.core\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|solutionrelative:sk.onlinecourse.core\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.service\\services\\coursecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|solutionrelative:sk.onlinecourse.service\\services\\coursecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.service\\iservice\\icoureseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|solutionrelative:sk.onlinecourse.service\\iservice\\icoureseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\repository\\icourserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\repository\\icourserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\implementation\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\implementation\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\implementation\\coursecategoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\implementation\\coursecategoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\repository\\icoursecategoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\repository\\icoursecategoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.service\\iservice\\icoursecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|solutionrelative:sk.onlinecourse.service\\iservice\\icoursecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947511E-BACF-488E-A837-37909FB4441A}|SK.OnlineCourse.API\\SK.OnlineCourse.API.csproj|solutionrelative:sk.onlinecourse.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.core\\entities\\onlinecoursedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|solutionrelative:sk.onlinecourse.core\\entities\\onlinecoursedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\sk.onlinecourse.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\sk.onlinecourse.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.service\\sk.onlinecourse.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4AC55D95-6D32-4C15-A3AA-DEA4154DD442}|SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj|solutionrelative:sk.onlinecourse.service\\sk.onlinecourse.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.core\\sk.onlinecourse.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B9D165AF-37FD-46F1-9E3A-B5153356823A}|SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj|solutionrelative:sk.onlinecourse.core\\sk.onlinecourse.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\database_script\\onlinecoursedb.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\database_script\\onlinecoursedb.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|c:\\users\\sameerkhaire(contrac\\onedrive - i3 verticals\\sameer\\online_course\\sk.onlinecourse.api\\sk.onlinecourse.data\\database_script\\onlinecoursedb.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{462BFC9D-12A0-48E1-8C3F-489D18305B81}|SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj|solutionrelative:sk.onlinecourse.data\\database_script\\onlinecoursedb.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\appsettings.json",
+              "RelativeToolTip": "SK.OnlineCourse.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T03:33:41.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CourseCategoryModel.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\Models\\CourseCategoryModel.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Core\\Models\\CourseCategoryModel.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\Models\\CourseCategoryModel.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Core\\Models\\CourseCategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:27:00.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\appsettings.Development.json",
+              "RelativeToolTip": "SK.OnlineCourse.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-21T10:53:36.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "RelativeToolTip": "SK.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:38:35.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Program.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.API\\Program.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Program.cs",
+              "RelativeToolTip": "SK.OnlineCourse.API\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:17:22.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "SK.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:51:15.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseModel.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\Models\\CourseModel.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Core\\Models\\CourseModel.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\Models\\CourseModel.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Core\\Models\\CourseModel.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAASwB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:07:00.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseServices.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Services\\CourseServices.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Service\\Services\\CourseServices.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Services\\CourseServices.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Service\\Services\\CourseServices.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:45:54.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Services\\CourseCategoryService.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Service\\Services\\CourseCategoryService.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Services\\CourseCategoryService.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Service\\Services\\CourseCategoryService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAtwBUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:30:44.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICourseRepo.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Repository\\ICourseRepo.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Data\\Repository\\ICourseRepo.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Repository\\ICourseRepo.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Data\\Repository\\ICourseRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:09:01.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CourseRepo.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Implementation\\CourseRepo.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Data\\Implementation\\CourseRepo.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Implementation\\CourseRepo.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Data\\Implementation\\CourseRepo.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAuwHkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:12:41.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICoureseService.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Iservice\\ICoureseService.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Service\\Iservice\\ICoureseService.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Iservice\\ICoureseService.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Service\\Iservice\\ICoureseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:45:21.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICourseCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Iservice\\ICourseCategoryService.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Service\\Iservice\\ICourseCategoryService.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\Iservice\\ICourseCategoryService.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Service\\Iservice\\ICourseCategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:28:50.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseCategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Implementation\\CourseCategoryRepo.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Data\\Implementation\\CourseCategoryRepo.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Implementation\\CourseCategoryRepo.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Data\\Implementation\\CourseCategoryRepo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:20:47.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICourseCategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Repository\\ICourseCategoryRepo.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Data\\Repository\\ICourseCategoryRepo.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Repository\\ICourseCategoryRepo.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Data\\Repository\\ICourseCategoryRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T12:19:23.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "SK.OnlineCourse.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:58:15.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SK.OnlineCourse.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj",
+              "RelativeToolTip": "SK.OnlineCourse.Service\\SK.OnlineCourse.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T10:38:30.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OnlineCourseDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\Entities\\OnlineCourseDbContext.cs",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Core\\Entities\\OnlineCourseDbContext.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\Entities\\OnlineCourseDbContext.cs",
+              "RelativeToolTip": "SK.OnlineCourse.Core\\Entities\\OnlineCourseDbContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:51:17.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SK.OnlineCourse.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj",
+              "RelativeToolTip": "SK.OnlineCourse.Core\\SK.OnlineCourse.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T10:38:26.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SK.OnlineCourse.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj",
+              "RelativeToolTip": "SK.OnlineCourse.Data\\SK.OnlineCourse.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T10:38:24.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OnlineCourseDB.sql ",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Database_Script\\OnlineCourseDB.sql",
+              "RelativeDocumentMoniker": "SK.OnlineCourse.Data\\Database_Script\\OnlineCourseDB.sql",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\OneDrive - i3 Verticals\\Sameer\\Online_Course\\SK.OnlineCourse.API\\SK.OnlineCourse.Data\\Database_Script\\OnlineCourseDB.sql",
+              "RelativeToolTip": "SK.OnlineCourse.Data\\Database_Script\\OnlineCourseDB.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-21T10:24:46.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

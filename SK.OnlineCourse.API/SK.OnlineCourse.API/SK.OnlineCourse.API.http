@@ -1,0 +1,6 @@
+@SK.OnlineCourse.API_HostAddress = http://localhost:5025
+
+GET {{SK.OnlineCourse.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
